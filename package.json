@@ -6,6 +6,11 @@
   "main": "./index.mjs",
   "keywords": ["magpie", "antigravity", "usage"],
   "magpie": {
+    "name": "Antigravity CLI Quota",
+    "summary": {
+      "en": "Show local agy quota windows in the Usage overview. Reads agy usage on manual refresh.",
+      "zh": "在用量概览显示本机 Antigravity CLI 额度，点击刷新时执行 agy usage。"
+    },
     "permissions": [],
     "panels": [
       {

@@ -6,8 +6,10 @@
 
 需要本机已安装支持 `agy usage` 的 Antigravity CLI，以及支持 `usage` 面板的 Magpie。已在 Magpie `0.1.4916` 的本机 Web 界面实测。
 
-在仓库目录运行安装命令，然后打开 Magpie 的「用量 → 概览」，滚动到「Antigravity CLI 额度」并点击「刷新额度」。
+在 Magpie 的「插件 → 发现」搜索 `Antigravity CLI Quota`，也可直接从 GitHub 安装。
 
 ```sh
-magpie plugin add "$PWD"
+magpie plugin add github:kagtua/agy-usage
 ```
+
+安装后打开「用量 → 概览」，滚动到「Antigravity CLI 额度」并点击「刷新额度」。
