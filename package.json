@@ -1,0 +1,19 @@
+{
+  "name": "magpie-agy-usage",
+  "version": "0.1.0",
+  "description": "Show local Antigravity CLI quotas in Magpie's Usage overview.",
+  "type": "module",
+  "main": "./index.mjs",
+  "keywords": ["magpie", "antigravity", "usage"],
+  "magpie": {
+    "permissions": [],
+    "panels": [
+      {
+        "slot": "usage",
+        "file": "panel/index.html",
+        "title": "Antigravity CLI quota",
+        "titles": { "zh": "Antigravity CLI 额度" }
+      }
+    ]
+  }
+}
