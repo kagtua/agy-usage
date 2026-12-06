@@ -1,24 +1,15 @@
 {
   "name": "magpie-agy-usage",
-  "version": "0.1.0",
-  "description": "Show local Antigravity CLI quotas in Magpie's Usage overview.",
+  "version": "0.2.0",
+  "description": "Native Magpie quota cards, history and menu bar readings from local agy usage.",
   "type": "module",
   "main": "./index.mjs",
   "keywords": ["magpie", "antigravity", "usage"],
   "magpie": {
     "name": "Antigravity CLI Quota",
     "summary": {
-      "en": "Show local agy quota windows in the Usage overview. Reads agy usage on manual refresh.",
-      "zh": "在用量概览显示本机 Antigravity CLI 额度，点击刷新时执行 agy usage。"
-    },
-    "permissions": [],
-    "panels": [
-      {
-        "slot": "usage",
-        "file": "panel/index.html",
-        "title": "Antigravity CLI quota",
-        "titles": { "zh": "Antigravity CLI 额度" }
-      }
-    ]
+      "en": "Show Antigravity allowance in Magpie's native quota cards, history and menu bar using the local agy usage command.",
+      "zh": "通过本机 agy usage，在 Magpie 原生额度卡、额度走势和菜单栏中显示 Antigravity 额度。"
+    }
   }
 }

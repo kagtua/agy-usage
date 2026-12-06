@@ -1,15 +1,11 @@
 # Magpie · Antigravity CLI 额度
 
-把 Antigravity CLI 当前会话的剩余额度显示在 Magpie 的「用量 → 概览」底部。面板显示各额度池的每周与 5 小时剩余百分比，以及 CLI 报告的重置时间。
-
-点击「刷新额度」时，插件只运行本机的 `agy usage`。它使用 CLI 已有的会话，以非交互模式执行。插件无登录流程、凭据读取、模型注册、反代或定时刷新。面板与命令之间只使用本机回环地址 `127.0.0.1:39371`。
-
-需要本机已安装支持 `agy usage` 的 Antigravity CLI，以及支持 `usage` 面板的 Magpie。已在 Magpie `0.1.4916` 的本机 Web 界面实测。
-
-在 Magpie 的「插件 → 发现」搜索 `Antigravity CLI Quota`，也可直接从 GitHub 安装。
+在 Magpie 原生额度卡、额度走势和菜单栏显示 Antigravity CLI 当前会话的额度。需要本机的 `agy usage` 能正常返回额度。
 
 ```sh
 magpie plugin add github:kagtua/agy-usage
 ```
 
-安装后打开「用量 → 概览」，滚动到「Antigravity CLI 额度」并点击「刷新额度」。
+在「用量 → 概览」查看 **Antigravity CLI (agy)**。Magpie 每次采样时读取各额度池的剩余百分比和重置时间，并从首次读取起保存历史。在 Magpie 菜单栏设置的额度选择器中勾选该卡片，可将读数显示在图标旁。
+
+插件只执行本机 `agy usage`。它向 Magpie 注册一个名为 `Local CLI` 的本地额度账户，密钥为空。读取时间由 Magpie 控制。插件没有登录流程、模型、请求转发或本地 HTTP 服务。历史归在这张本机卡片下，切换 agy 账号后，后续读数来自新的 CLI 会话。
